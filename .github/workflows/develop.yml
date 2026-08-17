@@ -38,3 +38,4 @@ jobs:
         with:
           name: Ultrapower-Clash-Server
           path: Ultrapowa Clash Server\bin\Release\*.exe
+          
